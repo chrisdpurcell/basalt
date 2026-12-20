@@ -21,7 +21,7 @@ including `--spec 16`, `--max-running` continuous batching, and `--vision dynami
 
 Pack variants and rate maps: `t.d.`
 
-### 8-bit pack
+### 8-bit packs
 
 `tools/convert/convert.py --checkpoint BF16_DIR --drafter DIR --vision-from NVFP4_DIR` builds an MXFP8 pack (type 46) from
 Meta's BF16 checkpoint: the token embedding, the head and every layer's projections rounded to E4M3 codes with a
